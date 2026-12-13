@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+# dataset is downloaded automatically (~170 MB) - don't commit it
+data/
+# keep results (images, report) but not the model weights unless you want them
+outputs/*.pt
